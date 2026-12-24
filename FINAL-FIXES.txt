@@ -1,0 +1,8 @@
+Final fix notes
+
+1. Approach transition: removed the horizontal scene translation and image clip-path reveal that exposed the grey section background as a rectangular panel during scrolling. The cinematic opacity and scale transitions remain.
+2. Full-bleed scenes: approach scene wrappers and images are forced to the full viewport width with no clipping edge.
+3. Service tiles: reset native browser button appearance, which can create a pale default border, while preserving subtle intentional grid dividers.
+4. Carousel media: removed borders/outlines from the work carousel and its image layers; retained a deeper soft shadow on the carousel.
+
+Run `npm install` and then `npm run dev` from this folder.
